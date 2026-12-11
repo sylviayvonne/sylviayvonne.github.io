@@ -26,13 +26,13 @@ STEP-BY-STEP
    C:\xampp\htdocs\sylvia-portfolio folder first, then copy the new one in.
 
 4. Open your browser and go to:
-      http://localhost/sylvia-portfolio/
+      http://localhost//sylviayvonne.github.io/
 
-   (If you typed http://localhost:8080/sylvia-portfolio/ and it did not
+   (If you typed http://localhost:8080//sylviayvonne.github.io/ and it did not
    work, Apache is using port 80 — use the address above.)
 
 5. To update the site later, replace the files inside
-   C:\xampp\htdocs\sylvia-portfolio and refresh the browser page.
+   C:\xampp\htdocs\/sylviayvonne.github.io and refresh the browser page.
 
 TROUBLESHOOTING
 ---------------
@@ -43,7 +43,7 @@ TROUBLESHOOTING
 * Port 80 already in use (Apache will not start)
   - In XAMPP Control Panel click "Config" next to Apache, then
     "httpd.conf", and change "Listen 80" to "Listen 8080".
-    Then use http://localhost:8080/sylvia-portfolio/
+    Then use http://localhost:8080//sylviayvonne.github.io/
   - Common cause: Skype or IIS using port 80. Quit Skype, or change
     the port as above.
 
