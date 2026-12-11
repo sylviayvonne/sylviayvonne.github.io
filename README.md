@@ -1,5 +1,4 @@
 # sylviayvonne.github.io
-Sylvia Yvonne Portfolio
 SYLVIA YVONNE PORTFOLIO — WINDOWS / XAMPP SETUP
 ===============================================
 
