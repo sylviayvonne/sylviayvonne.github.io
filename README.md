@@ -16,13 +16,13 @@ STEP-BY-STEP
 2. Copy the "sylvia-portfolio" folder into XAMPP's web folder:
       C:\xampp\htdocs\
    So the folder ends up here:
-      C:\xampp\htdocs\sylvia-portfolio\
+      C:\xampp\htdocs\sylviayvonne.github.io\
 
    It must contain index.html directly:
-      C:\xampp\htdocs\sylvia-portfolio\index.html
+      C:\xampp\htdocs\sylviayvonne.github.io\index.html
 
 3. If you are replacing an older copy, delete the old
-   C:\xampp\htdocs\sylvia-portfolio folder first, then copy the new one in.
+   C:\xampp\htdocs\sylviayvonne.github.io folder first, then copy the new one in.
 
 4. Open your browser and go to:
       http://localhost//sylviayvonne.github.io/
@@ -31,7 +31,7 @@ STEP-BY-STEP
    work, Apache is using port 80 — use the address above.)
 
 5. To update the site later, replace the files inside
-   C:\xampp\htdocs\/sylviayvonne.github.io and refresh the browser page.
+   C:\xampp\htdocs\sylviayvonne.github.io and refresh the browser page.
 
 TROUBLESHOOTING
 ---------------
